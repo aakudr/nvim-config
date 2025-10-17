@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/nothing/.config/nvim/lua/plugins/**)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
